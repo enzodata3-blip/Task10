@@ -1,0 +1,8 @@
+# Development requirements (extends requirements.txt)
+-r requirements.txt
+
+# Additional development tools
+ipdb>=0.13.0
+pytest-xdist>=3.3.0
+coverage>=7.3.0
+pre-commit>=3.4.0
