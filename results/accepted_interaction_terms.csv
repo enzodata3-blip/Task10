@@ -1,0 +1,8 @@
+feature_1,feature_2,term
+MedInc,AveOccup,MedInc_x_AveOccup
+MedInc,AveBedrms,MedInc_x_AveBedrms
+MedInc,AveRooms,MedInc_x_AveRooms
+AveRooms,AveOccup,AveRooms_x_AveOccup
+HouseAge,AveOccup,HouseAge_x_AveOccup
+AveRooms,Latitude,AveRooms_x_Latitude
+AveOccup,Latitude,AveOccup_x_Latitude
